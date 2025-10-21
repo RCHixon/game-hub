@@ -11,14 +11,19 @@ import { MatTabsModule } from '@angular/material/tabs';
 import { MatIconModule } from '@angular/material/icon';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatSelectModule } from '@angular/material/select';
+import { MatDialogModule } from '@angular/material/dialog';
 import { SearchBarComponent } from './components/search-bar/search-bar.component';
 import { HomeComponent } from './components/home/home.component';
+import { GameDashboardComponent } from './components/game-dashboard/game-dashboard.component';
+import { GameInfoModalComponent } from './components/game-info-modal/game-info-modal.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     SearchBarComponent,
-    HomeComponent
+    HomeComponent,
+    GameDashboardComponent,
+    GameInfoModalComponent
   ],
   imports: [
     BrowserModule,
@@ -30,6 +35,7 @@ import { HomeComponent } from './components/home/home.component';
     MatTabsModule,
     MatIconModule,
     FormsModule,
+    MatDialogModule
   ],
   providers: [
     provideClientHydration(),

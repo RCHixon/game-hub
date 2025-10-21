@@ -1,0 +1,24 @@
+.dashboard {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.game-pod {
+  cursor: pointer;
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.game-pod:hover {
+  transform: scale(1.05);
+}
+
+.game-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
